@@ -133,7 +133,10 @@
     }
   ],
   "events": {
-    "total": 0,
-    "types": {}
+    "total": 2,
+    "types": {
+      "PushEvent": 1,
+      "MemberEvent": 1
+    }
   }
 }
