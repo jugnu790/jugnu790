@@ -1,12 +1,12 @@
 {
   "username": "jugnu790",
   "range": {
-    "from": "2025-12-16T08:44:03.126212+00:00",
-    "to": "2026-12-16T08:44:03.126212+00:00"
+    "from": "2025-12-16T17:47:41.859202+00:00",
+    "to": "2026-12-16T17:47:41.859202+00:00"
   },
   "collection": {
-    "startedAt": "2025-12-16T08:44:03Z",
-    "endedAt": "2026-12-16T08:44:03Z",
+    "startedAt": "2025-12-16T17:47:41Z",
+    "endedAt": "2026-12-16T17:47:41Z",
     "totalCommitContributions": 20,
     "restrictedContributionsCount": 0,
     "commitContributionsByRepository": [
