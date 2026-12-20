@@ -11,7 +11,7 @@
     "followers": 2,
     "following": 3,
     "created_at": "2021-07-20T07:12:49Z",
-    "updated_at": "2026-12-01T06:17:28Z"
+    "updated_at": "2026-12-20T16:48:22Z"
   },
   "repositories": {
     "total": 29,
@@ -133,8 +133,9 @@
     }
   ],
   "events": {
-    "total": 2,
+    "total": 4,
     "types": {
+      "PullRequestEvent": 2,
       "PushEvent": 1,
       "MemberEvent": 1
     }
