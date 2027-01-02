@@ -133,9 +133,9 @@
     }
   ],
   "events": {
-    "total": 6,
+    "total": 10,
     "types": {
-      "PullRequestEvent": 3,
+      "PullRequestEvent": 7,
       "CreateEvent": 1,
       "PushEvent": 1,
       "MemberEvent": 1
