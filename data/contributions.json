@@ -1,12 +1,12 @@
 {
   "username": "jugnu790",
   "range": {
-    "from": "2026-01-01T23:54:35.356066+00:00",
-    "to": "2027-01-01T23:54:35.356066+00:00"
+    "from": "2026-01-02T02:34:33.548744+00:00",
+    "to": "2027-01-02T02:34:33.548744+00:00"
   },
   "collection": {
-    "startedAt": "2026-01-01T23:54:35Z",
-    "endedAt": "2027-01-01T23:54:35Z",
+    "startedAt": "2026-01-02T02:34:33Z",
+    "endedAt": "2027-01-02T02:34:33Z",
     "totalCommitContributions": 21,
     "restrictedContributionsCount": 0,
     "commitContributionsByRepository": [
@@ -54,12 +54,6 @@
       "weeks": [
         {
           "contributionDays": [
-            {
-              "date": "2026-01-01",
-              "contributionCount": 0,
-              "weekday": 4,
-              "color": "#ebedf0"
-            },
             {
               "date": "2026-01-02",
               "contributionCount": 0,
@@ -2456,6 +2450,12 @@
               "date": "2027-01-01",
               "contributionCount": 0,
               "weekday": 5,
+              "color": "#ebedf0"
+            },
+            {
+              "date": "2027-01-02",
+              "contributionCount": 0,
+              "weekday": 6,
               "color": "#ebedf0"
             }
           ]
